@@ -363,14 +363,14 @@ export default parseURLWithRegExp
 
 它返回一个对象，将正则表达式匹配的信息复制给具体的 URL 名称的属性。看看使用 parseURL() 方法解析前面的 URL 地址的结果吧：
 
-···js
+```js
 const URL = 'http://www.yaohaixiao.com/blog/how-to-parse-url-with-javascript/'
 const result = parseURL(URL)
 ```
 
 解析后的结果：
 
-···js
+```js
 {
   hash: undefined,
   host: "www.yaohaixiao.com",
